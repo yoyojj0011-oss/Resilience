@@ -1,0 +1,446 @@
+{
+  "version": "V0.5",
+  "status": "AI-assisted revised draft; native-speaker and measurement review pending",
+  "correct_index_zero_based": [
+    1,
+    0,
+    2,
+    2,
+    0,
+    1
+  ],
+  "locales": {
+    "zh": {
+      "ui": [
+        "選擇課程",
+        "開始練習",
+        "確認答案",
+        "下一題",
+        "查看結果",
+        "答對了",
+        "再想一想",
+        "請先選擇答案",
+        "重新練習",
+        "題目",
+        "學習完成",
+        "正確率",
+        "本次練習",
+        "返回教材",
+        "尚未完成",
+        "題目解析"
+      ],
+      "lessons": [
+        [
+          "官方資訊",
+          "認識消防署全民防災 e 點通。轉傳的截圖可能已過期，應查閱主管機關的最新資訊。"
+        ],
+        [
+          "時間與來源",
+          "閱讀訊息時，先確認發布單位、日期及更新時間。離線保存的資料只供平時學習，不能當成即時消息。"
+        ],
+        [
+          "語言與求助",
+          "看不懂資訊，可以請可信任的人或通譯協助。1955 是勞工諮詢申訴服務，不是緊急救災服務。"
+        ]
+      ],
+      "q": [
+        [
+          "想查閱官方防災資訊，以下哪個來源最適合？",
+          "轉貼官方標誌但未標來源的圖文",
+          "內政部消防署的全民防災 e 點通",
+          "未附原始連結的社群整理"
+        ],
+        [
+          "朋友轉傳一張沒有日期的資訊圖，如何確認內容仍適用？",
+          "查閱主管機關目前發布的資訊",
+          "詢問朋友何時收到圖片",
+          "找內容相同的其他轉傳圖片"
+        ],
+        [
+          "兩篇資訊的內容相似，哪些欄位最能幫助確認時效？",
+          "轉傳日期及分享次數",
+          "圖片製作日期及檔案大小",
+          "發布日期及更新時間"
+        ],
+        [
+          "先前離線保存的學習卡，在閱讀時應如何定位？",
+          "只要標示官方來源，就等於目前消息",
+          "只要翻譯正確，就能代表最新消息",
+          "平時複習教材，不能視為即時警報"
+        ],
+        [
+          "遇到看不懂的資訊，哪種做法較能協助確認原意？",
+          "請可信任的人或通譯協助理解",
+          "只閱讀自己熟悉的幾個關鍵字",
+          "依照其他人轉傳的簡短摘要判斷"
+        ],
+        [
+          "下列哪一種服務符合1955的主要定位？",
+          "即時災害警報查詢",
+          "勞工諮詢及申訴",
+          "緊急救災派遣"
+        ]
+      ]
+    },
+    "en": {
+      "ui": [
+        "Choose a lesson",
+        "Start practice",
+        "Check answer",
+        "Next question",
+        "View results",
+        "Correct",
+        "Try again next time",
+        "Choose an answer first",
+        "Practice again",
+        "Question",
+        "Practice complete",
+        "Accuracy",
+        "This practice",
+        "Back to lessons",
+        "Not completed",
+        "Answer review"
+      ],
+      "lessons": [
+        [
+          "Official information",
+          "Learn about the National Fire Agency disaster information service (全民防災 e 點通). Shared screenshots may be outdated; check the latest official information."
+        ],
+        [
+          "Date and source",
+          "Check the publisher, date and update time. Saved offline material is for learning, not a live alert."
+        ],
+        [
+          "Language and assistance",
+          "If information is unclear, ask a trusted person or interpreter. 1955 is a labor consultation and complaint service, not emergency response."
+        ]
+      ],
+      "q": [
+        [
+          "Where is the best place to look for official disaster information?",
+          "A repost with an official logo but no source",
+          "Taiwan National Fire Agency disaster information service (全民防災 e 點通)",
+          "A social media summary without an original link"
+        ],
+        [
+          "A friend forwards an undated information graphic. How can you check whether it still applies?",
+          "Check information currently published by the responsible agency",
+          "Ask when the friend received it",
+          "Find other reposts with the same content"
+        ],
+        [
+          "Two messages contain similar information. Which details best help check whether it is current?",
+          "Forwarding date and number of shares",
+          "Image creation date and file size",
+          "Publication date and update time"
+        ],
+        [
+          "How should you treat a previously saved offline learning card?",
+          "As current news whenever it names an official source",
+          "As the latest news whenever the translation is accurate",
+          "As material for review, not a live alert"
+        ],
+        [
+          "If you cannot understand information, which approach helps confirm its meaning?",
+          "Ask a trusted person or interpreter for help",
+          "Read only a few familiar keywords",
+          "Rely on a short summary forwarded by others"
+        ],
+        [
+          "Which service best describes the main role of 1955?",
+          "Live disaster alert lookup",
+          "Labor consultation and complaints",
+          "Emergency rescue dispatch"
+        ]
+      ]
+    },
+    "vi": {
+      "ui": [
+        "Chọn bài học",
+        "Bắt đầu luyện tập",
+        "Kiểm tra đáp án",
+        "Câu tiếp theo",
+        "Xem kết quả",
+        "Đúng",
+        "Hãy thử lại lần sau",
+        "Hãy chọn đáp án",
+        "Luyện tập lại",
+        "Câu hỏi",
+        "Hoàn thành luyện tập",
+        "Tỷ lệ đúng",
+        "Lần luyện tập này",
+        "Về bài học",
+        "Chưa hoàn thành",
+        "Xem đáp án"
+      ],
+      "lessons": [
+        [
+          "Thông tin chính thức",
+          "Tìm hiểu dịch vụ thông tin thiên tai của Cơ quan Phòng cháy chữa cháy (全民防災 e 點通). Ảnh chụp màn hình được chia sẻ có thể đã cũ; hãy kiểm tra thông tin chính thức mới nhất."
+        ],
+        [
+          "Ngày và nguồn",
+          "Kiểm tra cơ quan công bố, ngày và giờ cập nhật. Tài liệu lưu ngoại tuyến chỉ để học, không phải cảnh báo trực tiếp."
+        ],
+        [
+          "Ngôn ngữ và hỗ trợ",
+          "Nếu không hiểu, hãy hỏi người đáng tin cậy hoặc phiên dịch viên. 1955 là dịch vụ tư vấn và khiếu nại lao động, không phải dịch vụ cứu hộ khẩn cấp."
+        ]
+      ],
+      "q": [
+        [
+          "Nên tìm thông tin phòng chống thiên tai chính thức ở đâu?",
+          "Bài đăng lại có biểu trưng chính thức nhưng không ghi nguồn",
+          "Dịch vụ thông tin của Cơ quan Phòng cháy chữa cháy Đài Loan (全民防災 e 點通)",
+          "Bản tóm tắt trên mạng xã hội không có liên kết gốc"
+        ],
+        [
+          "Bạn nhận được hình thông tin không ghi ngày. Làm sao kiểm tra thông tin còn phù hợp?",
+          "Xem thông tin hiện được cơ quan có thẩm quyền công bố",
+          "Hỏi bạn bè nhận hình khi nào",
+          "Tìm các hình được chuyển tiếp có cùng nội dung"
+        ],
+        [
+          "Hai bản tin có nội dung tương tự. Chi tiết nào giúp kiểm tra tính cập nhật tốt nhất?",
+          "Ngày chuyển tiếp và số lượt chia sẻ",
+          "Ngày tạo hình và kích thước tệp",
+          "Ngày công bố và giờ cập nhật"
+        ],
+        [
+          "Nên sử dụng thẻ học đã lưu ngoại tuyến như thế nào?",
+          "Là tin hiện tại nếu ghi nguồn chính thức",
+          "Là tin mới nhất nếu bản dịch chính xác",
+          "Để ôn tập, không phải cảnh báo theo thời gian thực"
+        ],
+        [
+          "Khi không hiểu thông tin, cách nào giúp xác nhận ý nghĩa?",
+          "Nhờ người đáng tin cậy hoặc phiên dịch viên giúp hiểu",
+          "Chỉ đọc vài từ khóa quen thuộc",
+          "Dựa vào bản tóm tắt ngắn do người khác chuyển tiếp"
+        ],
+        [
+          "Dịch vụ nào phù hợp nhất với chức năng chính của 1955?",
+          "Tra cứu cảnh báo thiên tai theo thời gian thực",
+          "Tư vấn và khiếu nại lao động",
+          "Điều phối cứu hộ khẩn cấp"
+        ]
+      ]
+    },
+    "id": {
+      "ui": [
+        "Pilih pelajaran",
+        "Mulai latihan",
+        "Periksa jawaban",
+        "Soal berikutnya",
+        "Lihat hasil",
+        "Benar",
+        "Coba lagi lain kali",
+        "Pilih jawaban dahulu",
+        "Ulangi latihan",
+        "Soal",
+        "Latihan selesai",
+        "Persentase benar",
+        "Latihan ini",
+        "Kembali ke pelajaran",
+        "Belum selesai",
+        "Tinjau jawaban"
+      ],
+      "lessons": [
+        [
+          "Informasi resmi",
+          "Kenali layanan informasi bencana Badan Pemadam Kebakaran Nasional (全民防災 e 點通). Tangkapan layar yang dibagikan mungkin sudah usang; periksa informasi resmi terbaru."
+        ],
+        [
+          "Tanggal dan sumber",
+          "Periksa penerbit, tanggal, dan waktu pembaruan. Materi luring hanya untuk belajar, bukan peringatan langsung."
+        ],
+        [
+          "Bahasa dan bantuan",
+          "Jika tidak memahami informasi, mintalah bantuan orang tepercaya atau penerjemah. 1955 adalah layanan konsultasi dan pengaduan ketenagakerjaan, bukan layanan darurat."
+        ]
+      ],
+      "q": [
+        [
+          "Di mana sebaiknya mencari informasi kebencanaan resmi?",
+          "Unggahan ulang berlogo resmi tanpa sumber",
+          "Layanan informasi Badan Pemadam Kebakaran Nasional Taiwan (全民防災 e 點通)",
+          "Ringkasan media sosial tanpa tautan asli"
+        ],
+        [
+          "Teman meneruskan gambar informasi tanpa tanggal. Bagaimana memeriksa apakah isinya masih berlaku?",
+          "Periksa informasi terkini dari instansi yang berwenang",
+          "Tanyakan kapan teman menerima gambar",
+          "Cari unggahan ulang lain dengan isi yang sama"
+        ],
+        [
+          "Dua pesan berisi informasi serupa. Rincian mana paling membantu memeriksa kemutakhiran?",
+          "Tanggal penerusan dan jumlah bagikan",
+          "Tanggal pembuatan gambar dan ukuran berkas",
+          "Tanggal publikasi dan waktu pembaruan"
+        ],
+        [
+          "Bagaimana menyikapi kartu belajar yang telah disimpan secara luring?",
+          "Sebagai berita terkini jika mencantumkan sumber resmi",
+          "Sebagai berita terbaru jika terjemahannya tepat",
+          "Sebagai bahan belajar ulang, bukan peringatan waktu nyata"
+        ],
+        [
+          "Jika tidak memahami informasi, cara mana membantu memastikan maknanya?",
+          "Minta bantuan orang tepercaya atau juru bahasa",
+          "Baca hanya beberapa kata kunci yang dikenal",
+          "Andalkan ringkasan singkat yang diteruskan orang lain"
+        ],
+        [
+          "Layanan mana yang paling sesuai dengan fungsi utama 1955?",
+          "Pencarian peringatan bencana waktu nyata",
+          "Konsultasi dan pengaduan ketenagakerjaan",
+          "Pengiriman tim penyelamat darurat"
+        ]
+      ]
+    },
+    "th": {
+      "ui": [
+        "เลือกบทเรียน",
+        "เริ่มฝึก",
+        "ตรวจคำตอบ",
+        "ข้อต่อไป",
+        "ดูผล",
+        "ถูกต้อง",
+        "ลองใหม่ครั้งหน้า",
+        "กรุณาเลือกคำตอบ",
+        "ฝึกอีกครั้ง",
+        "คำถาม",
+        "ฝึกเสร็จแล้ว",
+        "อัตราคำตอบถูก",
+        "การฝึกครั้งนี้",
+        "กลับสู่บทเรียน",
+        "ยังไม่เสร็จ",
+        "ทบทวนคำตอบ"
+      ],
+      "lessons": [
+        [
+          "ข้อมูลทางการ",
+          "เรียนรู้บริการข้อมูลภัยพิบัติของหน่วยงานดับเพลิงแห่งชาติไต้หวัน (全民防災 e 點通) ภาพหน้าจอที่ส่งต่ออาจล้าสมัย โปรดตรวจสอบข้อมูลทางการล่าสุด"
+        ],
+        [
+          "วันที่และแหล่งที่มา",
+          "ตรวจสอบหน่วยงานที่เผยแพร่ วันที่ และเวลาอัปเดต สื่อที่บันทึกไว้ออฟไลน์ใช้เพื่อการเรียนรู้ ไม่ใช่การแจ้งเตือนสด"
+        ],
+        [
+          "ภาษาและความช่วยเหลือ",
+          "หากไม่เข้าใจข้อมูล ให้ขอความช่วยเหลือจากคนที่ไว้ใจหรือล่าม 1955 เป็นบริการปรึกษาและร้องเรียนด้านแรงงาน ไม่ใช่บริการกู้ภัยฉุกเฉิน"
+        ]
+      ],
+      "q": [
+        [
+          "ควรค้นหาข้อมูลภัยพิบัติทางการจากแหล่งใด",
+          "โพสต์ที่ส่งต่อมีตราทางการแต่ไม่ระบุแหล่งที่มา",
+          "บริการข้อมูลของหน่วยงานดับเพลิงแห่งชาติไต้หวัน (全民防災 e 點通)",
+          "สรุปในสื่อสังคมที่ไม่มีลิงก์ต้นฉบับ"
+        ],
+        [
+          "เพื่อนส่งต่อภาพข้อมูลที่ไม่มีวันที่ ควรตรวจสอบอย่างไรว่ายังใช้ได้",
+          "ตรวจสอบข้อมูลปัจจุบันจากหน่วยงานที่รับผิดชอบ",
+          "ถามเพื่อนว่าได้รับภาพเมื่อใด",
+          "หาภาพที่ส่งต่ออื่นซึ่งมีเนื้อหาเหมือนกัน"
+        ],
+        [
+          "ข้อความสองฉบับมีเนื้อหาคล้ายกัน ข้อมูลใดช่วยตรวจสอบความเป็นปัจจุบันได้ดีที่สุด",
+          "วันที่ส่งต่อและจำนวนครั้งที่แชร์",
+          "วันที่สร้างภาพและขนาดไฟล์",
+          "วันที่เผยแพร่และเวลาอัปเดต"
+        ],
+        [
+          "ควรใช้บัตรเรียนรู้ที่บันทึกไว้แบบออฟไลน์อย่างไร",
+          "ถือเป็นข่าวปัจจุบันถ้าระบุแหล่งทางการ",
+          "ถือเป็นข่าวล่าสุดถ้าแปลถูกต้อง",
+          "ใช้ทบทวนบทเรียน ไม่ใช่การแจ้งเตือนแบบเรียลไทม์"
+        ],
+        [
+          "หากไม่เข้าใจข้อมูล วิธีใดช่วยยืนยันความหมาย",
+          "ขอให้คนที่ไว้ใจหรือล่ามช่วยอธิบาย",
+          "อ่านเพียงคำสำคัญที่คุ้นเคยไม่กี่คำ",
+          "อาศัยสรุปสั้น ๆ ที่ผู้อื่นส่งต่อ"
+        ],
+        [
+          "บริการใดตรงกับหน้าที่หลักของ 1955",
+          "ค้นหาการแจ้งเตือนภัยแบบเรียลไทม์",
+          "บริการปรึกษาและร้องเรียนด้านแรงงาน",
+          "จัดส่งหน่วยกู้ภัยฉุกเฉิน"
+        ]
+      ]
+    },
+    "tl": {
+      "ui": [
+        "Pumili ng aralin",
+        "Simulan ang pagsasanay",
+        "Suriin ang sagot",
+        "Susunod na tanong",
+        "Tingnan ang resulta",
+        "Tama",
+        "Subukang muli sa susunod",
+        "Pumili muna ng sagot",
+        "Magsanay muli",
+        "Tanong",
+        "Tapos na ang pagsasanay",
+        "Porsiyento ng tama",
+        "Pagsasanay na ito",
+        "Bumalik sa aralin",
+        "Hindi pa tapos",
+        "Balikan ang sagot"
+      ],
+      "lessons": [
+        [
+          "Opisyal na impormasyon",
+          "Alamin ang serbisyo ng impormasyon sa sakuna ng National Fire Agency (全民防災 e 點通). Maaaring luma na ang ipinasa na screenshot; tingnan ang pinakabagong opisyal na impormasyon."
+        ],
+        [
+          "Petsa at pinagmulan",
+          "Suriin ang naglabas, petsa at oras ng pag-update. Ang materyal na na-save para sa offline na pag-aaral ay para sa pagbabalik-aral, hindi agarang babala."
+        ],
+        [
+          "Wika at tulong",
+          "Kung hindi nauunawaan ang impormasyon, humingi ng tulong sa mapagkakatiwalaang tao o tagapagsalin. Ang 1955 ay serbisyo sa konsultasyon at reklamo tungkol sa paggawa, hindi serbisyong pang-emergency."
+        ]
+      ],
+      "q": [
+        [
+          "Saan pinakamainam maghanap ng opisyal na impormasyon tungkol sa sakuna?",
+          "Muling ibinahaging post na may opisyal na sagisag ngunit walang pinagmulan",
+          "Serbisyo ng Taiwan National Fire Agency (全民防災 e 點通)",
+          "Buod sa social media na walang orihinal na link"
+        ],
+        [
+          "Nagpadala ang kaibigan ng larawang walang petsa. Paano malalaman kung naaangkop pa ito?",
+          "Suriin ang kasalukuyang impormasyon ng kinauukulang ahensiya",
+          "Itanong kung kailan natanggap ng kaibigan ang larawan",
+          "Humanap ng ibang ipinasa na larawang pareho ang nilalaman"
+        ],
+        [
+          "Magkahawig ang nilalaman ng dalawang mensahe. Alin ang pinakamainam na batayan ng pagiging napapanahon?",
+          "Petsa ng pagpasa at dami ng pagbabahagi",
+          "Petsa ng paggawa ng larawan at laki ng file",
+          "Petsa ng paglalathala at oras ng pag-update"
+        ],
+        [
+          "Paano dapat ituring ang kard na na-save para sa offline na pag-aaral?",
+          "Kasalukuyang balita basta may opisyal na pinagmulan",
+          "Pinakabagong balita basta tama ang salin",
+          "Materyal sa pagbabalik-aral, hindi agarang babala"
+        ],
+        [
+          "Kung hindi nauunawaan ang impormasyon, alin ang makatutulong upang matiyak ang kahulugan?",
+          "Humingi ng tulong sa mapagkakatiwalaang tao o tagapagsalin",
+          "Basahin lamang ang ilang pamilyar na salita",
+          "Umasa sa maikling buod na ipinasa ng iba"
+        ],
+        [
+          "Alin ang pangunahing tungkulin ng 1955?",
+          "Pagtingin sa agarang babala tungkol sa sakuna",
+          "Konsultasyon at reklamo tungkol sa paggawa",
+          "Pagpapadala ng pangkat na pang-emergency"
+        ]
+      ]
+    }
+  }
+}
